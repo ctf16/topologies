@@ -1,0 +1,13 @@
+Port 22
+PermitRootLogin yes
+PasswordAuthentication no
+PubkeyAuthentication yes
+HostKey /etc/ssh/external_keys/ssh_host_rsa_key
+HostKey /etc/ssh/external_keys/ssh_host_ecdsa_key
+HostKey /etc/ssh/external_keys/ssh_host_ed25519_key
+AuthorizedKeysFile /root/.ssh/authorized_keys
+
+KexAlgorithms mlkem768x25519-sha256
+HostKeyAlgorithms ssh-ed25519,rsa-sha2-512
+LogLevel DEBUG3
+
